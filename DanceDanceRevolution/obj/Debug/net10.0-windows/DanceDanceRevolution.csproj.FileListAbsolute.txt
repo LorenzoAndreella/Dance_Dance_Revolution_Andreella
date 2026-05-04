@@ -1,0 +1,17 @@
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\bin\Debug\net10.0-windows\DanceDanceRevolution.exe
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\bin\Debug\net10.0-windows\DanceDanceRevolution.deps.json
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\bin\Debug\net10.0-windows\DanceDanceRevolution.runtimeconfig.json
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\bin\Debug\net10.0-windows\DanceDanceRevolution.dll
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\bin\Debug\net10.0-windows\DanceDanceRevolution.pdb
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\DanceDanceRevolution.Form1.resources
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\DanceDanceRevolution.Properties.Resources.resources
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\DanceDanceRevolution.csproj.GenerateResource.cache
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\DanceDanceRevolution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\DanceDanceRevolution.AssemblyInfoInputs.cache
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\DanceDanceRevolution.AssemblyInfo.cs
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\DanceDanceRevolution.csproj.CoreCompileInputs.cache
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\DanceDanceRevolution.dll
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\refint\DanceDanceRevolution.dll
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\DanceDanceRevolution.pdb
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\DanceDanceRevolution.genruntimeconfig.cache
+C:\Users\lorenzo\Desktop\c sharp\DanceDanceRevolution\DanceDanceRevolution\obj\Debug\net10.0-windows\ref\DanceDanceRevolution.dll
